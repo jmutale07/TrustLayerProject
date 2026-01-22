@@ -1,14 +1,15 @@
 {
-  "name": "${PROJECT_NAME}",
+  "name": "trustlayerproject",
   "version": "1.0.0",
-  "description": "",
-  "main": "dist/index.js",
+  "description": "Event Feedback Hub",
+  "private": true,
   "scripts": {
-    "build": "tsc"
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd server && npm run build && cd ../client && npm run build"
   },
-  "dependencies": {},
   "devDependencies": {
     "typescript": "^5.5.3"
-  },
-  "private": true
+  }
 }
